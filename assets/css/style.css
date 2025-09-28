@@ -3,7 +3,7 @@
 }
 
 :root {
-  --header-bg: #10375c;
+  --header-bg: #2d1b69;
 }
 
 html {
@@ -38,7 +38,7 @@ a {
   display: inline-block;
   min-width: 205px;
   line-height: 60px;
-  background: #2e80ce;
+  background: #7c3aed;
   color: #fff;
   text-align: center;
   font-size: 1.8rem;
@@ -52,7 +52,7 @@ a {
 }
 
 .section-heading {
-  color: #10375c;
+  color: #1e1b4b;
   font-size: 5rem;
   font-weight: 600;
   line-height: 1.2;
@@ -87,8 +87,8 @@ a {
 }
 
 .control__btn:hover {
-  background: #2e80ce;
-  border-color: #2e80ce;
+  background: #7c3aed;
+  border-color: #7c3aed;
   color: #fff;
 }
 
@@ -106,6 +106,11 @@ a {
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+
+.logo {
+  height: 40px;
+  width: auto;
 }
 
 .navbar__list {
@@ -266,14 +271,14 @@ a {
 
 .service-item:hover .service-item__icon {
   color: #fff;
-  background: #2e80ce;
+  background: #7c3aed;
 }
 
 .service-item__icon {
   width: 60px;
   height: 60px;
   border-radius: 30px;
-  background: #eff6fd;
+  background: #f3f4f6;
   box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.05);
   display: flex;
   justify-content: center;
@@ -284,7 +289,7 @@ a {
 }
 
 .service-item__heading {
-  color: #10375c;
+  color: #1e1b4b;
   font-size: 1.8rem;
   font-weight: 600;
   line-height: normal;
@@ -323,18 +328,26 @@ a {
   padding: 43px;
   border-radius: 4px;
   background: #fff;
-  border: 16px solid #eaf6ff;
+  border: 16px solid #e5e7eb;
   transition: 0.25s;
 }
 
 .work-item:hover {
-  border-color: #2e80ce;
+  border-color: #7c3aed;
   transform: translateY(-16px);
+}
+
+.work-item__icon {
+  width: 48px;
+  height: 48px;
+  color: #7c3aed;
+  display: block;
+  margin: 0 auto;
 }
 
 .work-item__heading {
   margin-top: 18px;
-  color: #10375c;
+  color: #1e1b4b;
   font-size: 2.6rem;
   font-weight: 600;
   line-height: 1.38;
@@ -351,7 +364,7 @@ a {
 .work-item__more {
   margin-top: 18px;
   display: inline-block;
-  color: #2e80ce;
+  color: #7c3aed;
   font-size: 1.6rem;
   font-weight: 400;
   line-height: 1.75;
@@ -435,7 +448,7 @@ a {
 
 .team-item__img-bg {
   border-radius: 6px;
-  background: #eaf6ff;
+  background: #e5e7eb;
   padding-top: 28px;
   overflow: hidden;
 }
@@ -446,7 +459,7 @@ a {
 
 .team-item__name {
   margin-top: 12px;
-  color: #10375c;
+  color: #1e1b4b;
   text-align: center;
   font-size: 1.6rem;
   line-height: 1.75;
@@ -475,7 +488,7 @@ a {
   padding: 0 70px;
   height: 427px;
   border-radius: 4px;
-  background: #2e80ce;
+  background: #7c3aed;
 }
 
 .install__img {
@@ -534,7 +547,7 @@ a {
 .blog__more {
   margin-top: 28px;
   display: inline-block;
-  color: #10375c;
+  color: #1e1b4b;
   font-size: 1.8rem;
   font-weight: 600;
   line-height: 1.56;
@@ -588,7 +601,7 @@ a {
 }
 
 .blog-item__heading {
-  color: #10375c;
+  color: #1e1b4b;
   font-size: 1.6rem;
   font-weight: 600;
   line-height: 1.62;
@@ -605,13 +618,13 @@ a {
 .blog-item__more {
   display: inline-block;
   margin-top: 12px;
-  color: #10375c;
+  color: #1e1b4b;
   font-size: 1.4rem;
   font-weight: 400;
 }
 
 .blog-item__more:hover {
-  color: #2e80ce;
+  color: #7c3aed;
 }
 
 /* ==================== Appointment ====================== */
@@ -630,7 +643,7 @@ a {
   display: block;
   width: 136px;
   height: 2px;
-  background: #2e80ce;
+  background: #7c3aed;
   margin: 18px auto 0;
 }
 
@@ -647,7 +660,7 @@ a {
 .footer {
   margin-top: 170px;
   padding-top: 100px;
-  background: #10375c;
+  background: #2d1b69;
   font-family: "Open Sans", sans-serif;
 }
 
@@ -704,12 +717,12 @@ a {
   height: 32px;
   border-radius: 50%;
   background: #fff;
-  color: #2e80ce;
+  color: #7c3aed;
   transition: 0.25s;
 }
 
 .footer__social-btn:hover {
-  background: #2e80ce;
+  background: #7c3aed;
   color: #fff;
 }
 
@@ -739,7 +752,7 @@ a {
   width: 108px;
   height: 46px;
   border-radius: 4px;
-  background: #2e80ce;
+  background: #7c3aed;
   color: #fff;
   font-size: 1.4rem;
   font-weight: 600;
